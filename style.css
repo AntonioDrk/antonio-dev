@@ -1,0 +1,32 @@
+body,
+html {
+    width: 100%;
+    margin: 0;
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.card-header {
+
+    width: 50%;
+}
+
+.card-header img {
+    width: 100%;
+}
+
+.navbar {
+    top: 0;
+    height: 2.5rem;
+    width: 100%;
+    background-color: black;
+}
+
+.nav-title {
+    color: aliceblue;
+}
