@@ -1,26 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Druker Remus Antonio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthony Druker · Gameplay & Engine Programmer</title>
+<meta name="description" content="Portfolio of Anthony (Remus-Antonio) Druker: gameplay and engine programmer, also full-stack web developer.">
+<meta property="og:title" content="Anthony Druker · Gameplay & Engine Programmer">
+<meta property="og:description" content="Games, engines and web work by Anthony Druker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Pixelify+Sans:wght@400;600&family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- set the saved style before first paint to avoid a flash -->
+<script>try{if(localStorage.getItem('style')==='minimal')document.documentElement.className='minimal'}catch(e){}</script>
 </head>
 <body>
-    <div class="navbar">
-        <div class="nav-title">
-            Anthony
-        </div>
-    </div>
-    <div class="card">
-        <div class="card-body">
-            <h1>Hi,<br>I'm Druker Remus-Antonio</h1>
-            <h2>but most people call me Anthony</h2>
-        </div>
-        <div class="card-header">
-            <img src="https://thumbs.dreamstime.com/b/default-placeholder-businessman-half-length-portr-portrait-photo-avatar-man-gray-color-113622427.jpg" alt="Portrait image of self">
-        </div>
-    </div>
+<nav class="top wrap">
+  <a class="logo" href="#top">Anthony</a>
+  <div class="links">
+    <a href="#games">Games</a>
+    <a href="#web">Web</a>
+    <a href="#work">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="seg" role="group" aria-label="Site style">
+    <button id="b-pixel" type="button">Pixel</button>
+    <button id="b-minimal" type="button">Minimal</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="copy wrap">
+    <h1>Anthony<br>Druker</h1>
+    <p>Gameplay and engine programmer. I build games in Unity and C#, and renderers in C++ and Rust.</p>
+    <div class="cta"><a href="#games">See the games</a><a href="#work">Experience</a></div>
+  </div>
+</header>
+
+<div class="layout wrap">
+  <main>
+    <section id="games">
+      <h2>Games &amp; engines</h2>
+      <p class="lede">Gameplay, systems and rendering work.</p>
+      <div class="grid" id="g-games"></div>
+    </section>
+    <section id="web">
+      <h2>Web development</h2>
+      <p class="lede">Full-stack products and real-time apps.</p>
+      <div class="grid" id="g-web"></div>
+    </section>
+  </main>
+
+  <aside id="work" aria-label="Experience">
+    <h2>Experience</h2>
+    <p class="lede">Tap a role for details.</p>
+    <div id="jobs"></div>
+    <h3 class="sub">Education</h3>
+    <ul class="edu">
+      <li><b>MSc, Graphics, Multimedia &amp; Virtual Reality</b><span>Faculty of Automatic Control and Computers, Bucharest · 2022</span></li>
+      <li><b>BSc, Computer Science</b><span>University of Bucharest · 2020</span></li>
+    </ul>
+  </aside>
+</div>
+
+<footer id="contact" class="wrap">
+  <h2>Contact</h2>
+  <p>Based in Bucharest, Romania. Open to gameplay and engine roles.</p>
+  <div class="cta">
+    <a href="https://github.com/AntonioDrk">GitHub</a>
+    <!-- add an email link here: <a href="mailto:you@example.com">Email</a> -->
+  </div>
+</footer>
+
+<script src="main.js"></script>
 </body>
 </html>
